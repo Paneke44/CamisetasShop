@@ -7,6 +7,7 @@ var session = require('express-session');
 
 var productos = require('./data/jsonStoreSync');
 var indexRouter = require('./routes/index');
+var authRouter = require('./routes/auth');
 
 var app = express();
 
@@ -43,6 +44,7 @@ app.use(function (req, res, next) {
 });
 
 app.use('/', indexRouter);
+app.use('/', authRouter);
 
 app.use(function (req, res, next) {
   next(createError(404, 'La página que buscas no existe'));
