@@ -236,9 +236,9 @@ h1 { margin-top: 0; }
 
 .pie {
   display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.4rem 1rem;
+  align-items: center;
+  text-align: center;
+  gap: 0.3rem;
   padding: 1rem 1.5rem;
   border-top: 2px solid var(--negro);
   background: var(--gris-fondo);
