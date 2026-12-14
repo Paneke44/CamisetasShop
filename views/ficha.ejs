@@ -18,6 +18,11 @@
 
     <h2>Descripción</h2>
     <div class="descripcion"><%- c.descripcion %></div>
+    <% if (logged) { %>
+        <form class="zona-admin" id="form-eliminar" action="/camiseta/<%= c.id %>/eliminar" method="POST">
+          <button type="submit" class="boton peligro">Eliminar camiseta</button>
+        </form>
+      <% } %>
   </div>
 </section>
 <script src="/javascripts/ficha.js"></script>
