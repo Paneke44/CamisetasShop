@@ -1,0 +1,12 @@
+<%- include('partials/cabecera') %>
+<h1>Camisetas en oferta</h1>
+<% if (camisetas.length === 0) { %>
+  <p class="aviso">Ahora mismo no hay camisetas en oferta.</p>
+<% } else { %>
+  <section class="rejilla">
+    <% camisetas.forEach(function (c) { %>
+      <%- include('partials/tarjeta', { c: c }) %>
+    <% }) %>
+  </section>
+<% } %>
+<%- include('partials/pie') %>

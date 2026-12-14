@@ -1,0 +1,23 @@
+<%- include('partials/cabecera') %>
+<h1>Estilo <%= estilo %></h1>
+
+<div class="filtro">
+  <label for="color">Color:</label>
+  <select id="color" data-estilo="<%= estilo %>">
+    <option value="">Todos los colores</option>
+    <% colores.forEach(function (col) { %>
+      <option value="<%= col %>" <%= col === color ? 'selected' : '' %>><%= col %></option>
+    <% }) %>
+  </select>
+</div>
+
+<% if (camisetas.length === 0) { %>
+  <p class="aviso">No hay camisetas de ese color en este estilo.</p>
+<% } else { %>
+  <section class="rejilla">
+    <% camisetas.forEach(function (c) { %>
+      <%- include('partials/tarjeta', { c: c }) %>
+    <% }) %>
+  </section>
+<% } %>
+<%- include('partials/pie') %>

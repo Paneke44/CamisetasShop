@@ -1,0 +1,14 @@
+<%- include('partials/cabecera') %>
+<h1>Sobre nosotros</h1>
+<section class="nosotros">
+  <div class="texto">
+    <p>En CamisetasShop vendemos camisetas de estilo casual, deportivo, vintage y urbano para todos los gustos.</p>
+    <p>Esta tienda es un proyecto de clase de Desarrollo de Interfaces Web, hecho con Node.js, Express y EJS.</p>
+    <div class="autor">
+      <strong><%= alumno.nombre %></strong>
+      <span><%= alumno.curso %> · <%= alumno.ciclo %> · <%= alumno.anio %></span>
+    </div>
+  </div>
+  <img src="https://picsum.photos/seed/nosotros/600/400" alt="Nuestro equipo">
+</section>
+<%- include('partials/pie') %>

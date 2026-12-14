@@ -1,0 +1,9 @@
+<article class="tarjeta">
+    <img src="<%= c.imagenes[0] %>" alt="<%= c.nombre %>" loading="lazy">
+    <div class="tarjeta-info">
+      <% if (c.oferta) { %><span class="etiqueta">Oferta</span><% } %>
+      <h3><%= c.nombre %></h3>
+      <p class="precio"><%= c.precio.toFixed(2).replace('.', ',') %> €</p>
+      <a class="boton" href="/camiseta/<%= c.id %>">Ver detalle</a>
+    </div>
+  </article>

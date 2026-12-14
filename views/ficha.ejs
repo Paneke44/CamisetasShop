@@ -1,0 +1,23 @@
+<%- include('partials/cabecera') %>
+<section class="ficha">
+  <div class="galeria">
+    <img id="principal" class="principal" src="<%= c.imagenes[0] %>" alt="<%= c.nombre %>">
+    <div class="miniaturas">
+      <% c.imagenes.forEach(function (img, i) { %>
+        <img class="mini <%= i === 0 ? 'seleccionada' : '' %>" src="<%= img %>" alt="<%= c.nombre %> (<%= i + 1 %>)">
+      <% }) %>
+    </div>
+  </div>
+
+  <div class="datos">
+    <h1><%= c.nombre %></h1>
+    <% if (c.oferta) { %><span class="etiqueta">Oferta</span><% } %>
+    <p class="precio"><%= c.precio.toFixed(2).replace('.', ',') %> €</p>
+    <p>Talla: <%= c.talla %> · Color: <%= c.color %></p>
+    <p>Estilo: <a href="/estilo/<%= c.estilo %>"><%= c.estilo %></a></p>
+
+    <h2>Descripción</h2>
+    <div class="descripcion"><%- c.descripcion %></div>
+  </div>
+</section>
+<%- include('partials/pie') %>

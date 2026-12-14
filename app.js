@@ -25,7 +25,7 @@ app.use(session({
   saveUninitialized: false
 }));
 
-// Datos de alumno (HU8 y pie): CAMBIAR por los tuyos
+// datos del alumno
 app.locals.alumno = {
   nombre: 'Angel Paneque Morales',
   curso: '2º',
@@ -33,7 +33,7 @@ app.locals.alumno = {
   anio: '2026'
 };
 
-// Variables disponibles en todas las vistas (menú, sesión)
+// variables para todas las vistas
 app.use(function (req, res, next) {
   res.locals.logged = req.session.logged === true;
   res.locals.estilos = Array.from(productos.getDistinct('estilo'));

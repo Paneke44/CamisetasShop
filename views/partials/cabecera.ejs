@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= titulo %> | CamisetasShop</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a class="logo" href="/">CamisetasShop</a>
+    <nav class="menu">
+      <a href="/" class="<%= activo === 'inicio' ? 'activo' : '' %>">Inicio</a>
+      <% estilos.forEach(function (e) { %>
+        <a href="/estilo/<%= e %>" class="<%= activo === e ? 'activo' : '' %>"><%= e.charAt(0).toUpperCase() + e.slice(1) %></a>
+      <% }) %>
+      <a href="/nosotros" class="<%= activo === 'nosotros' ? 'activo' : '' %>">Sobre nosotros</a>
+      <% if (logged) { %>
+        <a href="/logout">Logout</a>
+      <% } else { %>
+        <a href="/login" class="<%= activo === 'login' ? 'activo' : '' %>">Login</a>
+      <% } %>
+    </nav>
+  </header>
+  <main class="contenido">

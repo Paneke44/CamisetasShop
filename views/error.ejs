@@ -1,3 +1,7 @@
-<h1><%= message %></h1>
-<h2><%= error.status %></h2>
-<pre><%= error.stack %></pre>
+<%- include('partials/cabecera') %>
+<section class="error-pagina">
+  <h1>Error <%= status %></h1>
+  <p class="error"><%= message %></p>
+  <a class="boton" href="/">Volver al inicio</a>
+</section>
+<%- include('partials/pie') %>
