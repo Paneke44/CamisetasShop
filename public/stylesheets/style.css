@@ -235,22 +235,18 @@ h1 { margin-top: 0; }
 .aviso { color: var(--gris-oscuro); }
 
 .pie {
-  display: flex;
-  align-items: center;
   text-align: center;
-  gap: 0.3rem;
   padding: 1rem 1.5rem;
   border-top: 2px solid var(--negro);
   background: var(--gris-fondo);
   font-size: 0.9rem;
 }
 
-.pie p { margin: 0; }
+.pie p { margin: 0.2rem 0; }
 
 @media (max-width: 700px) {
   .cabecera { flex-direction: column; align-items: flex-start; }
   .ficha, .nosotros { grid-template-columns: 1fr; }
   .rejilla { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
   .contenido { padding: 1rem; }
-  .pie { flex-direction: column; }
 }
